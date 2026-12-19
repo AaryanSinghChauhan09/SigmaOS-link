@@ -1,6 +1,6 @@
 ---
 name: sigmaos-link-maintenance
-description: Maintain SigmaOS-link (system): link(1)-compatible filesystem operation
+description: "Maintain SigmaOS-link (system): link(1)-compatible filesystem operation"
 ---
 
 # SigmaOS-link Maintenance & Parity Skill
